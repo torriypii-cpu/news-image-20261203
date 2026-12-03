@@ -13,11 +13,20 @@ with a picture and a short caption for each of the six stories
 below, plus an "Also today" strip of four more headlines. Every
 story was checked against news reports dated 3 December 2026.
 
+**Correction (3 December 2026):** the first version of this entry
+pictured two stories that were in fact from 3 December *2025* — the
+German president's state visit to the UK (GOV.UK, 3 December 2025)
+and the Lebanon–Israel civilian talks in Naqoura (AFP, 3 December
+2025). Both panels have been replaced with the stories above, and
+the strip's Senate item moved up into panel 1; its strip slot now
+carries a Reuters story of 3 December 2026 (South Korea's Supreme
+Court upholds the former first lady's five-year prison term).
+
 | # | Story |
 |---|-------|
-| 1 | Germany's President Steinmeier begins a state visit to the UK — the first by a German head of state in 27 years |
+| 1 | Nvidia CEO Jensen Huang is set to testify before the US Senate Banking Committee over alleged diversion of advanced chips to China |
 | 2 | Kim Jong Un ends his historic state visit to China and heads home after talks with Xi Jinping |
-| 3 | Lebanon and Israel hold their first civilian-level direct talks in decades, in Naqoura |
+| 3 | The UN marks the International Day of Persons with Disabilities; the disability rights convention (CRPD) turns 20 |
 | 4 | A winter storm floods 20,000 tents of displaced families in Gaza; hospitals swamped |
 | 5 | California: Governor Newsom declares a state of emergency after a deadly storm floods Los Angeles |
 | 6 | New Jersey: a man kills two children and a police officer in an overnight rampage before officers shoot him dead |
